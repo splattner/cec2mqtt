@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/splattner/cec2mqtt/compare/v1.0.0...v1.0.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/eclipse/paho.mqtt.golang to v1.5.2 ([#32](https://github.com/splattner/cec2mqtt/issues/32)) ([fc1f415](https://github.com/splattner/cec2mqtt/commit/fc1f4155f2f6703b784504db6ceb3c81fe32ba79))
+
 ## 1.0.0 (2026-11-21)
 
 
